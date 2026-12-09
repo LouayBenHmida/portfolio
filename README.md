@@ -83,7 +83,7 @@ J’ai obtenu mon **Baccalauréat en Informatique en 2026 avec une moyenne gén�
 **Compétences :** Unity, C#
 **Supports :**
 
-<img src="source/Unity/img1.jpg" alt="Unity Game" height="200"> \<img src="source/Unity/img2.jpg" alt="Unity Game" height="200">
+<img src="source/Unity/img1.jpg" alt="Unity Game" height="200"> <img src="source/Unity/img2.jpg" alt="Unity Game" height="200">
 
 <img src="source/Unity/gif2.gif" alt="Unity Game" width="800">
 
@@ -95,7 +95,7 @@ J’ai obtenu mon **Baccalauréat en Informatique en 2026 avec une moyenne gén�
 **Compétences :** HTML/CSS/JS, PHP, Arduino
 **Supports :**
 
-<img src="source/Web/Vid1.gif" alt="Website Screenshot" width="800"> \<img src="source/Web/Vid2.gif" alt="Website Screenshot" width="800">
+<img src="source/Web/Vid1.gif" alt="Website Screenshot" width="800"> <img src="source/Web/Vid2.gif" alt="Website Screenshot" width="800">
 
 ---
 
@@ -105,7 +105,7 @@ J’ai obtenu mon **Baccalauréat en Informatique en 2026 avec une moyenne gén�
 **Compétences :** Python, PyQt5
 **Supports :**
 
-<img src="source/Python/script1.png" alt="Python App" width="600"> \<img src="source/Python/script2.png" alt="Python App" width="600">
+<img src="source/Python/script1.png" alt="Python App" width="600"> <img src="source/Python/script2.png" alt="Python App" width="600">
 
 ---
 
@@ -115,7 +115,7 @@ J’ai obtenu mon **Baccalauréat en Informatique en 2026 avec une moyenne gén�
 **Compétences :** Modding, création de contenu
 **Supports :**
 
-<img src="source/Mods/img3.png" alt="Game Modding" width="800"> \img src="source/Mods/img1.png" alt="Game Modding" width="800"> <img src="source/Mods/img2.png" alt="Game Modding" width="800">
+<img src="source/Mods/img3.png" alt="Game Modding" width="800"> <img src="source/Mods/img1.png" alt="Game Modding" width="800"> <img src="source/Mods/img2.png" alt="Game Modding" width="800">
 
 ---
 
