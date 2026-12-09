@@ -51,7 +51,7 @@ J’ai obtenu mon **Baccalauréat en Informatique en 2026 avec une moyenne gén�
 
 - **Modding & Création de Contenu**
 
-  - Création et vente de mods pour jeux vidéo, avec gestion d’une page Patreon : environ 3 700 USD gagnés à l’âge de 16 ans, 1 500 abonnés et plus de 120 000 vues sur YouTube.
+  - Création et vente de mods pour jeux vidéo, avec gestion d’une page Patreon : environ 5 000 USD gagnés à l’âge de 16 ans, 2 700 abonnés et plus de 120 000 vues sur YouTube.
 
 - **Python & Résolution de problèmes**
 
