@@ -22,8 +22,8 @@ J’ai obtenu mon **Baccalauréat en Informatique en 2026 avec une moyenne gén�
 
 **Documents officiels :**
 
-- [Attestation de réussite au Baccalauréat](source/DiplomeBac.jfif)
-- [Relevé de notes du Baccalauréat](source/ReleveDeNote.jfif)
+- [Attestation de réussite au Baccalauréat](source/DiplomeBac.jpg)
+- [Relevé de notes du Baccalauréat](source/ReleveDeNote.jpg)
 
 ---
 
@@ -70,6 +70,7 @@ J’ai obtenu mon **Baccalauréat en Informatique en 2026 avec une moyenne gén�
 
 **Description :** Voitures contrôlées via application Android et Bluetooth
 **Compétences :** Arduino (C), développement Android
+
 **Supports :**
 
 <img src="source/Arduino/Car1.jpg" alt="Arduino Car" width="400" height="300">
@@ -81,6 +82,7 @@ J’ai obtenu mon **Baccalauréat en Informatique en 2026 avec une moyenne gén�
 
 **Description :** Participation à des projets d’un studio de jeux local
 **Compétences :** Unity, C#
+
 **Supports :**
 
 <img src="source/Unity/img1.jpg" alt="Unity Game" height="200"> <img src="source/Unity/img2.jpg" alt="Unity Game" height="200">
@@ -93,6 +95,7 @@ J’ai obtenu mon **Baccalauréat en Informatique en 2026 avec une moyenne gén�
 
 **Description :** Plateforme d’apprentissage dédiée aux composants Arduino, avec tutoriels vidéo et simulation en temps réel
 **Compétences :** HTML/CSS/JS, PHP, Arduino
+
 **Supports :**
 
 <img src="source/Web/Vid1.gif" alt="Website Screenshot" width="800"> <img src="source/Web/Vid2.gif" alt="Website Screenshot" width="800">
@@ -103,6 +106,7 @@ J’ai obtenu mon **Baccalauréat en Informatique en 2026 avec une moyenne gén�
 
 **Description :** Programmes mathématiques et applications graphiques avec PyQt5
 **Compétences :** Python, PyQt5
+
 **Supports :**
 
 <img src="source/Python/script1.png" alt="Python App" width="600"> <img src="source/Python/script2.png" alt="Python App" width="600">
