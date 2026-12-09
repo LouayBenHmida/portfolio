@@ -72,8 +72,8 @@ J’ai obtenu mon **Baccalauréat en Informatique en 2026 avec une moyenne gén�
 **Compétences :** Arduino (C), développement Android
 **Supports :**
 
-\<img src="source/Arduino/Car1.jpg" alt="Arduino Car" width="400" height="300">
-\<img src="source/Arduino/Car2.jpg" alt="Arduino Car" width="400" height="300">
+<img src="source/Arduino/Car1.jpg" alt="Arduino Car" width="400" height="300">
+<img src="source/Arduino/Car2.jpg" alt="Arduino Car" width="400" height="300">
 
 ---
 
@@ -83,9 +83,9 @@ J’ai obtenu mon **Baccalauréat en Informatique en 2026 avec une moyenne gén�
 **Compétences :** Unity, C#
 **Supports :**
 
-\<img src="source/Unity/img1.jpg" alt="Unity Game" height="200"> \<img src="source/Unity/img2.jpg" alt="Unity Game" height="200">
+<img src="source/Unity/img1.jpg" alt="Unity Game" height="200"> \<img src="source/Unity/img2.jpg" alt="Unity Game" height="200">
 
-\<img src="source/Unity/gif2.gif" alt="Unity Game" width="800">
+<img src="source/Unity/gif2.gif" alt="Unity Game" width="800">
 
 ---
 
