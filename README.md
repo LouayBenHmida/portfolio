@@ -22,8 +22,8 @@ J’ai obtenu mon **Baccalauréat en Informatique en 2026 avec une moyenne gén�
 
 **Documents officiels :**
 
-- [Attestation de réussite au Baccalauréat](source/bac/attestation-reussite.pdf)
-- [Relevé de notes du Baccalauréat](source/bac/releve-notes.pdf)
+- [Attestation de réussite au Baccalauréat](source/DiplomeBac.jfif)
+- [Relevé de notes du Baccalauréat](source/ReleveDeNote.jfif)
 
 ---
 
@@ -127,7 +127,7 @@ Je souhaite poursuivre des études universitaires en **Informatique**, idéaleme
 
 ## 📫 Contact
 
-- GitHub : [https://github.com/Louay-Ben-Hmida](https://github.com/Louay-Ben-Hmida)
+- GitHub : [https://github.com/LouayBenHmida](https://github.com/LouayBenHmida)
 - Email : [louayy.benhmida@gmail.com](mailto\:louayy.benhmida@gmail.com)
 
 ---
